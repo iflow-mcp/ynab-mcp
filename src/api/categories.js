@@ -470,10 +470,10 @@ async function getRecommendedAllocations(params) {
       // Extract month and year for analysis
       const [yearStr, monthStr] = params.month.split('-');
       const year = parseInt(yearStr, 10);
-      const month = parseInt(monthStr, 10);
+      const monthNum = parseInt(monthStr, 10);
       
       // Create date for previous month
-      const prevMonthDate = new Date(year, month - 2, 1); // -2 because months are 0-indexed
+      const prevMonthDate = new Date(year, monthNum - 2, 1); // -2 because months are 0-indexed
       const prevMonth = `${prevMonthDate.getFullYear()}-${String(prevMonthDate.getMonth() + 1).padStart(2, '0')}`;
       const prevMonthFormatted = `${prevMonth}-01`;
       

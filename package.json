@@ -1,8 +1,11 @@
 {
-  "name": "ynab-mcp",
+  "name": "@iflow-mcp/ynab-mcp",
   "version": "0.1.0",
   "description": "YNAB Model Context Protocol (MCP) server for Claude Code integration",
   "main": "src/server.js",
+  "bin": {
+    "ynab-mcp": "src/server.js"
+  },
   "scripts": {
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
@@ -27,7 +30,7 @@
   },
   "homepage": "https://github.com/mattweg/ynab-mcp#readme",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.10.1",
+    "@modelcontextprotocol/sdk": "^1.21.1",
     "axios": "^1.6.0",
     "body-parser": "^1.20.2",
     "cors": "^2.8.5",

@@ -1,3 +1,5 @@
+#!/usr/bin/env node
+
 /**
  * YNAB MCP Server
  * Main entry point for the YNAB Model Context Protocol server
